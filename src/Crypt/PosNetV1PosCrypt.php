@@ -56,7 +56,7 @@ class PosNetV1PosCrypt extends AbstractCrypt
     {
         $actualHash = $this->hashFromParams($posAccount, $data, $data['MacParams'], ':');
 
-        if ($actualHash !== $data['Mac']) {
+        if (!\hash_equals($actualHash, (string) $data['Mac'])) {
             $this->logger->error('hash check failed', [
                 'order_id' => $data['OrderId'],
             ]);

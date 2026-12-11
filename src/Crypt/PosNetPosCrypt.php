@@ -55,7 +55,7 @@ class PosNetPosCrypt extends AbstractCrypt
         ];
         $hashStr        = implode(static::HASH_SEPARATOR, $secondHashData);
 
-        if ($this->hashString($hashStr) !== $data['mac']) {
+        if (!\hash_equals($this->hashString($hashStr), (string) $data['mac'])) {
             $this->logger->error('hash check failed', [
                 'order_id' => $data['xid'],
             ]);
