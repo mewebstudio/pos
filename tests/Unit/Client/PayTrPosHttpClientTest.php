@@ -85,9 +85,6 @@ class PayTrPosHttpClientTest extends TestCase
     }
 
     #[DataProvider('getApiUrlDataProvider')]
-    /**
-     * @dataProvider getApiUrlDataProvider
-     */
     public function testGetApiUrl(string $txType, string $expected): void
     {
         $this->assertSame($expected, $this->client->getApiURL($txType));

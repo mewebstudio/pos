@@ -465,9 +465,6 @@ class AccountFactoryTest extends TestCase
         );
     }
 
-    /**
-     * @dataProvider createForGatewayDataProvider
-     */
     #[DataProvider('createForGatewayDataProvider')]
     public function testCreateForGateway(string $gatewayClass, string $bank, array $credentials, string $expectedAccountClass): void
     {
