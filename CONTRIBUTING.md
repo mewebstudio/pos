@@ -173,7 +173,7 @@ adımlara bakın.
 
 ## Değişikliğiniz için test yazmak
 
-Tam konvansiyonlar (dosya konumları, `@covers`, mocking kuralları, data
+Tam konvansiyonlar (dosya konumları, `#[CoversClass]` attribute'ları, mocking kuralları, data
 provider'lar, assertion stili) [`CLAUDE.md`](./CLAUDE.md#unit-testing)'de
 anlatılıyor — bir test dosyası yazmadan önce o bölümü okuyun. Kısa özet:
 
